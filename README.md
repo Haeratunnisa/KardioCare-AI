@@ -1,11 +1,5 @@
 # KardioCare AI: Aligning Quantized Large Language Models through Low-Rank Adaptation with a Deterministic Agent Harness for Cardiovascular Consultation
 
-[![DOI](https://shields.io)](https://doi.org)
-[![Hugging Face](https://shields.io)](https://huggingface.co)
-[![License: MIT](https://shields.io)](LICENSE)
-[![Python 3.10+](https://shields.io)](https://python.org)
-[![Framework: Unsloth](https://shields.io)](https://github.com)
-
 Official implementation, dataset artifacts, and evaluation scripts for **KardioCare AI**—a hybrid expert system architecture that decouples probabilistic linguistic reasoning (*Llama-3-8B-Instruct* fine-tuned via 4-bit QLoRA) from deterministic retrieval, clinical vital-sign calculation, and output syntax sanitization (*Agent Harness*).
 
 ---
