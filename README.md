@@ -102,7 +102,7 @@ python src/telegram_bot.py
 ---
 
 ## Data & Model Weights Availability
-* **Dataset & Evaluation Artifacts (Mendeley Data):** [https://doi.org](https://doi.org)
+* **Dataset & Evaluation Artifacts (Mendeley Data):** [https://10.17632/452m2f3xps.1](https://doi.org)
 * **Fine-Tuned LoRA Adapter Weights (Hugging Face):** [haeratunnisa/llama3-8b-kardiovaskular-lora](https://huggingface.co)
 
 ---
