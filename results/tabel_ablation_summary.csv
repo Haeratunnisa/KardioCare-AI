@@ -1,0 +1,5 @@
+Konfigurasi,ROUGE-L (QA & Reasoning),Cosine Sim (QA & Reasoning),Akurasi Tool/Klarifikasi (%),Akurasi Penolakan OOD (%),Bebas Kebocoran Tag (%),Skor Klinis Judge (1-5),Rata-rata Latensi (detik)
+1_Base_LLM,13.49,29.17,58.82,100.0,75.0,3.29,16.46
+2_Base_Harness,21.41,38.82,29.41,100.0,98.53,3.39,16.12
+3_IFT_Only,20.47,29.38,58.82,100.0,94.12,3.49,6.77
+4_IFT_Harness,25.31,34.24,47.06,100.0,100.0,3.4,6.34
