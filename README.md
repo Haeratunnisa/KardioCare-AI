@@ -102,8 +102,8 @@ python src/telegram_bot.py
 ---
 
 ## Data & Model Weights Availability
-* **Dataset & Evaluation Artifacts (Mendeley Data):** [https://10.17632/452m2f3xps.1](https://doi.org)
-* **Fine-Tuned LoRA Adapter Weights (Hugging Face):** [haeratunnisa/llama3-8b-kardiovaskular-lora](https://huggingface.co)
+* **Dataset & Evaluation Artifacts (Mendeley Data):** Hairatunnisa (2026), *"Indonesian Cardiovascular Medical Text Corpus"*, Mendeley Data, V1, [https://doi.org/10.17632/452m2f3xps.1](https://doi.org/10.17632/452m2f3xps.1)
+* **Fine-Tuned LoRA Adapter Weights (Hugging Face):** [haeratunnisa/llama3-8b-kardiovaskular-lora](https://huggingface.co/haeratunnisa/llama3-8b-kardiovaskular-lora)
 
 ---
 
