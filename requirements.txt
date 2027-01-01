@@ -1,0 +1,21 @@
+# Core LLM & Parameter-Efficient Fine-Tuning (QLoRA)
+torch>=2.1.0
+transformers>=4.44.0
+accelerate>=0.33.0
+peft>=0.12.0
+bitsandbytes>=0.43.0
+unsloth
+
+# RAG Retrieval, Data Processing & Evaluation Metrics
+scikit-learn>=1.3.0
+numpy>=1.24.0
+pandas>=2.0.0
+openpyxl>=3.1.0
+tqdm>=4.66.0
+matplotlib>=3.7.0
+
+# Telegram Bot Interface
+pyTelegramBotAPI>=4.16.0
+
+# Optional: Automated LLM-as-a-Judge Clinical Scoring
+google-genai>=0.3.0
